@@ -1,21 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="108" viewBox="0 0 880 108" role="img" aria-label="Language distribution by code size: TypeScript 75%, JavaScript 8.4%, MDX 6.1%, Go 4.3%, Python 3.3%, Rust 0.6%, Other 2.2%">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="132" viewBox="0 0 880 132" role="img" aria-label="Language distribution by code size: TypeScript 72.4%, JavaScript 8.1%, MDX 5.9%, Go 4.2%, Kotlin 3.2%, Python 3.2%, Rust 0.6%, Other 2.4%">
 <text x="32" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5" fill="#006AFF">LANGUAGES</text>
 <text x="848" y="38" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#417E87" fill-opacity="0.8">by code size across my repositories and organizations</text>
 <clipPath id="langbar"><rect x="32" y="54" width="816" height="12" rx="6"/></clipPath>
 <g clip-path="url(#langbar)">
-<rect x="32.0" y="54" width="612.5" height="12" fill="#3178c6"/>
-<rect x="644.0" y="54" width="69.0" height="12" fill="#f1e05a"/>
-<rect x="712.5" y="54" width="50.3" height="12" fill="#fcb32c"/>
-<rect x="762.3" y="54" width="35.6" height="12" fill="#00ADD8"/>
-<rect x="797.4" y="54" width="27.4" height="12" fill="#3572A5"/>
-<rect x="824.3" y="54" width="5.4" height="12" fill="#dea584"/>
-<rect x="829.2" y="54" width="18.5" height="12" fill="#8b97a8"/>
+<rect x="32.0" y="54" width="591.3" height="12" fill="#3178c6"/>
+<rect x="622.8" y="54" width="66.6" height="12" fill="#f1e05a"/>
+<rect x="688.9" y="54" width="48.6" height="12" fill="#fcb32c"/>
+<rect x="737.0" y="54" width="34.8" height="12" fill="#00ADD8"/>
+<rect x="771.3" y="54" width="26.6" height="12" fill="#A97BFF"/>
+<rect x="797.4" y="54" width="26.6" height="12" fill="#3572A5"/>
+<rect x="823.5" y="54" width="5.4" height="12" fill="#dea584"/>
+<rect x="828.4" y="54" width="20.1" height="12" fill="#8b97a8"/>
 </g>
-<circle cx="36.0" cy="90.0" r="4" fill="#3178c6"/><text x="45.0" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">TypeScript 75%</text>
-<circle cx="177.4" cy="90.0" r="4" fill="#f1e05a"/><text x="186.4" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">JavaScript 8.4%</text>
-<circle cx="322.5" cy="90.0" r="4" fill="#fcb32c"/><text x="331.5" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">MDX 6.1%</text>
-<circle cx="423.2" cy="90.0" r="4" fill="#00ADD8"/><text x="432.2" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">Go 4.3%</text>
-<circle cx="512.5" cy="90.0" r="4" fill="#3572A5"/><text x="521.5" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">Python 3.3%</text>
-<circle cx="629.2" cy="90.0" r="4" fill="#dea584"/><text x="638.2" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">Rust 0.6%</text>
-<circle cx="732.2" cy="90.0" r="4" fill="#8b97a8"/><text x="741.2" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">Other 2.2%</text>
+<circle cx="36.0" cy="90.0" r="4" fill="#3178c6"/><text x="45.0" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">TypeScript 72.4%</text>
+<circle cx="188.9" cy="90.0" r="4" fill="#f1e05a"/><text x="197.9" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">JavaScript 8.1%</text>
+<circle cx="334.0" cy="90.0" r="4" fill="#fcb32c"/><text x="343.0" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">MDX 5.9%</text>
+<circle cx="434.8" cy="90.0" r="4" fill="#00ADD8"/><text x="443.8" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">Go 4.2%</text>
+<circle cx="524.0" cy="90.0" r="4" fill="#A97BFF"/><text x="533.0" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">Kotlin 3.2%</text>
+<circle cx="640.8" cy="90.0" r="4" fill="#3572A5"/><text x="649.8" y="94.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">Python 3.2%</text>
+<circle cx="36.0" cy="114.0" r="4" fill="#dea584"/><text x="45.0" y="118.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">Rust 0.6%</text>
+<circle cx="139.0" cy="114.0" r="4" fill="#8b97a8"/><text x="148.0" y="118.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="12.5" fill="#417E87">Other 2.4%</text>
 </svg>
